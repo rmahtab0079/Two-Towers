@@ -1,0 +1,20 @@
+[project]
+name = "two-towers"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rageebmahtab", email = "rageeb.mahtab@rokt.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "kagglehub>=1.0.3",
+    "pandas>=3.1.0",
+]
+
+[project.scripts]
+two-towers = "two_towers:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
